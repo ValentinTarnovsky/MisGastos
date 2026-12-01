@@ -16,3 +16,8 @@ backups/
 Thumbs.db
 .vscode/
 .idea/
+
+# Compilacion y app instalada en uso
+app/
+dist-autostart/
+dist-autostart-2/
